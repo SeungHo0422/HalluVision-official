@@ -1,0 +1,62 @@
+[
+    {
+        "id": 0,
+        "original_text": "[REDACTED]",
+        "summary_text": "Evil Corp, a notorious cybercriminal group, has shifted to using LockBit ransomware after facing U.S. sanctions. Researchers have identified UNC2165 as the latest incarnation of Evil Corp, using FakeUpdates and LockBit to target networks. By deploying different ransomware like Hades and LockBit, Evil Corp aims to distance itself and continue profiting from criminal activities, adapting to market demands like any other business.",
+        "qa_text": "{LockBit ransomware, Target networks, OFAC sanctions, FakeUpdates infection chain, Evil Corp}"
+    },
+    {
+        "id": 1,
+        "original_text": "[REDACTED]",
+        "summary_text": "Lockbit emerged as the most active ransomware group in July, with 62 attacks, surpassing other groups like Hiveleaks and BlackBasta. The resurgence of ransomware attacks, with 198 successful campaigns in July, indicates a growing threat landscape. The rise of Hiveleaks and BlackBasta, associated with Conti, suggests a shift in cybercrime operations. The authors anticipate further increases in ransomware attacks as we move into August.",
+        "qa_text": "{Lockbit, NCC Group, Ransomware attacks, $15 million, Conti}"
+    },
+    {
+        "id": 2,
+        "original_text": "[REDACTED]",
+        "summary_text": "The recent Hacker Summer Camp at BSides LV, Black Hat USA, and DEF CON featured a mix of cybersecurity enthusiasts. Notable findings included a Zoom privilege escalation hack, a Boeing aircraft tablet flaw, a Starlink satellite vulnerability, and new HTTP request smuggling attacks. Major themes included the Ukraine war, Log4j concerns, and insights on US cyber-defenses. DEF CON celebrated its 30th anniversary as a Hacker Homecoming.",
+        "qa_text": "{no answer, macOS operating system, fault injection attack, Realtek bug, SpaceX}"
+    },
+    {
+        "id": 3,
+        "original_text": "[REDACTED]",
+        "summary_text": "State-sponsored actors from North Korea are using the unique Maui ransomware to target healthcare organizations with precision, avoiding ransom notes. The malware allows manual execution, enabling attackers to encrypt specific files and exfiltrate data. Healthcare's financial resources and outdated IT systems make it a prime target for cybercriminals, who exploit the sector's urgency to restore operations quickly. The FBI, CISA, and Treasury advise against paying ransoms.",
+        "qa_text": "{Maui ransomware, Healthcare organizations, Outdated IT systems, Indicators of compromise, Federal Bureau of Investigation (FBI)}"
+    },
+    {
+        "id": 4,
+        "original_text": "[REDACTED]",
+        "summary_text": "Magecart campaigns have compromised 300 restaurants using MenuDrive, Harbortouch, and InTouchPOS services, stealing payment-card credentials from over 50,000 cards. Researchers from Recorded Future found e-skimmer scripts injected into online ordering portals, leading to the exposure of customers' data. The attackers targeted smaller platforms, highlighting the persistent challenges in securing e-commerce sites and the interconnected nature of cyberattacks.",
+        "qa_text": "{Magecart, MenuDrive, Vulnerable code, Malicious domains, Recorded Future}"
+    },
+    {
+        "id": 5,
+        "original_text": "[REDACTED]",
+        "summary_text": "Cybercriminals are utilizing popular messaging apps like Telegram and Discord to store stolen data, host malware, and deploy bots for malicious activities. Intel 471 researchers have identified these platforms as convenient tools for threat actors to execute persistent campaigns, targeting unsuspecting users. By leveraging the built-in features of these apps, cybercriminals can steal credentials, store data, and host malware payloads, posing a significant threat to users' security.",
+        "qa_text": "{Ducktail, Discord, Data storage, Webhooks, Intel 471}"
+    },
+    {
+        "id": 6,
+        "original_text": "[REDACTED]",
+        "summary_text": "The malware dubbed Orbit is a sneaky Linux threat that steals data from various commands and utilities, storing it on the affected machine. It achieves persistence by hooking key functions, evades detection, sets up SSH backdoors, and harvests credentials. Unlike other Linux threats, Orbit extensively uses files to store stolen data and infects all running processes on the machine. Its unique techniques make it a significant threat in the cybersecurity landscape.",
+        "qa_text": "{Orbit, Linux, SSH backdoor, XOR encrypted strings, Intezer}"
+    },
+    {
+        "id": 7,
+        "original_text": "[REDACTED]",
+        "summary_text": "Fronton botnet, initially known for DDoS attacks, has expanded its capabilities to include social media manipulation. Nisos researchers discovered that Fronton can create fake social media accounts, control likes and comments, and even use machine learning for behavior analysis. The botnet's SANA dashboard allows users to deploy coordinated disinformation campaigns. The platform's operators can specify actions and maintain fake bot friendships. The tool's real-world usage remains unclear, with the web portal active on a new domain as of April 2022.",
+        "qa_text": "{Fronton, SANA, Fake social media accounts, Newsbreaks, Nisos}"
+    },
+    {
+        "id": 8,
+        "original_text": "[REDACTED]",
+        "summary_text": "ZuoRAT, a sophisticated multistage RAT, targets popular SOHO routers from Cisco, Netgear, and others. It can access LAN, capture packets, and perform man-in-the-middle attacks. Researchers suspect state-sponsored involvement due to its high level of sophistication. ZuoRAT exploits unpatched devices, leveraging the COVID-19 remote work shift. With over 80 compromised targets, it poses a significant threat to corporate networks and remote workers.",
+        "qa_text": "{ZuoRAT, SOHO routers, CVE-2020-26878 and CVE-2020-26879, Black Lotus Labs, Lumen Technologies}"
+    },
+    {
+        "id": 9,
+        "original_text": "[REDACTED]",
+        "summary_text": "A new callback phishing campaign is impersonating security companies, including CrowdStrike, to trick victims into downloading malware. The campaign uses urgent emails instructing recipients to call a provided number, leading them to a malicious website. Researchers believe the malware used includes RATs and ransomware. CrowdStrike warns customers to be cautious and never contacts them in this manner. Security experts emphasize the importance of cybersecurity awareness training to combat such threats.",
+        "qa_text": "{no answer, no answer, no answer, no answer, CrowdStrike}"
+    }
+]

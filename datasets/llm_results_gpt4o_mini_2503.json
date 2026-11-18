@@ -1,0 +1,62 @@
+[
+    {
+        "id": 0,
+        "original_text": "[REDACTED]",
+        "summary_text": "Evil Corp is rebranding and shifting tactics to evade U.S. sanctions, now utilizing LockBit ransomware through a group identified as UNC2165. Researchers from Mandiant Intelligence note that UNC2165 employs the FakeUpdates infection chain to infiltrate networks. This evolution reflects a strategic pivot to maintain profitability, as the group also explores other ransomware like Hades. The use of LockBit, with its RaaS model, allows UNC2165 to blend in with other affiliates while continuing its criminal activities.",
+        "qa_text": "{LockBit, no answer, no answer, FakeUpdates, Evil Corp}"
+    },
+    {
+        "id": 1,
+        "original_text": "[REDACTED]",
+        "summary_text": "Lockbit has emerged as the most prolific ransomware group this summer, leading with 62 attacks in July, a significant increase from the previous month. Following Lockbit are Hiveleaks and BlackBasta, with 27 and 24 attacks respectively, both showing rapid growth. Researchers noted a total of 198 successful ransomware campaigns in July, a 47% rise from June. The resurgence is linked to the restructuring of the Conti group, now manifesting through these offshoots.",
+        "qa_text": "{Lockbit, no answer, no answer, no answer, NCC Group}"
+    },
+    {
+        "id": 2,
+        "original_text": "[REDACTED]",
+        "summary_text": "The recent 'Hacker Summer Camp' featured significant cybersecurity discussions at BSides LV, Black Hat USA, and DEF CON. Key highlights included vulnerabilities in Zoom and Boeing's Electronic Flight Bag, a hack on SpaceX's Starlink, and a new HTTP request smuggling attack. Themes included the ongoing Ukraine cyber incidents and the Log4j vulnerability. DEF CON celebrated its 30th anniversary, emphasizing a sense of reunion after pandemic disruptions, while Chris Krebs addressed the need for broader cybersecurity focus beyond nation-state threats.",
+        "qa_text": "no answer, macOS, flaw in the Electronic Flight Bag, no answer, SpaceX"
+    },
+    {
+        "id": 3,
+        "original_text": "[REDACTED]",
+        "summary_text": "North Korean state-sponsored actors are deploying Maui ransomware, which uniquely targets specific files without leaving a ransom note. Active since at least May 2021, Maui employs manual execution, allowing attackers to selectively encrypt files, making it more malicious and tactically advantageous. The healthcare sector is particularly vulnerable due to outdated systems and the urgency to restore operations, prompting organizations to consider paying ransoms. Federal agencies warn of ongoing threats and advise against ransom payments.",
+        "qa_text": "{Maui ransomware, no answer, no answer, no answer, FBI}"
+    },
+    {
+        "id": 4,
+        "original_text": "[REDACTED]",
+        "summary_text": "Two Magecart campaigns have compromised over 50,000 payment cards from approximately 300 restaurants using MenuDrive, Harbortouch, and InTouchPOS services. Researchers from Recorded Future reported that e-skimmer scripts were injected into these platforms, exposing customers' payment card data and personal information. The campaigns began in late 2021 and early 2022, with ongoing infections and malicious domains still active. Smaller restaurant platforms remain attractive targets for cybercriminals due to their vulnerabilities.",
+        "qa_text": "{Magecart, MenuDrive, no answer, authorizen[.]net, Recorded Future}"
+    },
+    {
+        "id": 5,
+        "original_text": "[REDACTED]",
+        "summary_text": "Cybercriminals are exploiting the built-in features of popular messaging apps like Telegram and Discord to facilitate their malicious activities. Research from Intel 471 reveals that these platforms are used for storing stolen data, hosting malware, and executing bots for data theft. Notable malware, such as Ducktail and Blitzed Grabber, utilize these apps to steal sensitive information like passwords and credit card details, leveraging their cloud infrastructure for hosting and data transmission without restrictions.",
+        "qa_text": "{Ducktail, Telegram, no answer, no answer, Intel 471}"
+    },
+    {
+        "id": 6,
+        "original_text": "[REDACTED]",
+        "summary_text": "The malware known as Orbit targets Linux systems, stealing data from various commands and utilities while affecting all running processes. It employs advanced evasion techniques, including \"hermetic hooking\" of libraries, to gain persistence and evade detection. Orbit can be installed as a persistent or volatile implant, utilizing a dropper to load its malicious payload. It also harvests credentials and provides remote access via SSH, distinguishing itself from other Linux threats by its extensive use of files for storing stolen data.",
+        "qa_text": "{Orbit, Linux, no answer, no answer, Intezer}"
+    },
+    {
+        "id": 7,
+        "original_text": "[REDACTED]",
+        "summary_text": "The Fronton botnet, first highlighted in March 2020, has capabilities beyond DDoS attacks, including social media manipulation. Researchers from Nisos reveal that Fronton can create numerous fake social media accounts to influence public opinion. Its web-based dashboard, SANA, allows users to manage social media events, control interactions, and utilize machine learning for behavior tracking. The tool's real-world usage remains unclear, but it continues to operate under a new domain as of April 2022.",
+        "qa_text": "{Fronton, SANA, no answer, no answer, Nisos}"
+    },
+    {
+        "id": 8,
+        "original_text": "[REDACTED]",
+        "summary_text": "ZuoRAT is a sophisticated multi-stage remote access trojan (RAT) targeting popular SOHO routers from Cisco, Netgear, and others since April 2020. Exploiting known vulnerabilities, it enables packet capture and man-in-the-middle attacks through DNS and HTTPS hijacking. Researchers suggest it may be state-sponsored due to its advanced evasion techniques and the ability to maintain undetected access. Approximately 80 targets have been compromised, highlighting significant risks for corporate networks with remote workers.",
+        "qa_text": "{ZuoRAT, SOHO routers, CVE-2020-26878, no answer, Lumen Technologies}"
+    },
+    {
+        "id": 9,
+        "original_text": "[REDACTED]",
+        "summary_text": "A new callback phishing campaign is impersonating security companies, including CrowdStrike, to trick victims into making phone calls that lead to malware downloads. The campaign uses urgent phishing emails claiming network breaches, directing recipients to call a number for an audit. Researchers warn that this tactic resembles previous campaigns like BazarCall, and emphasize the importance of cybersecurity awareness training to help users recognize legitimate communications. CrowdStrike advises customers to report such phishing attempts.",
+        "qa_text": "{no answer, no answer, no answer, no answer, CrowdStrike}"
+    }
+]
