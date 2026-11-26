@@ -60,11 +60,18 @@ The full dataset, including the human-validation labels, is on Mendeley Data.
 ## Citation
 
 ```bibtex
-@article{song2026halluvision,
-  title   = {Measuring Hallucination in Large Language Models for Cyber Threat Intelligence: An Exploratory Study},
-  author  = {Song, Seungho and Lee, Donggyu and Kim, Jaehan and Choi, Jiyoung and Kim, Jinwoo},
-  journal = {Computers and Electrical Engineering},
-  year    = {2026}
+@article{SONG2027111699,
+title = {Measuring hallucination in large language models for cyber threat intelligence: An exploratory study},
+journal = {Computers and Electrical Engineering},
+volume = {142},
+pages = {111699},
+year = {2027},
+issn = {0045-7906},
+doi = {https://doi.org/10.1016/j.compeleceng.2026.111699},
+url = {https://www.sciencedirect.com/science/article/pii/S004579062600769X},
+author = {Seungho Song and Donggyu Lee and Jaehan Kim and Jiyoung Choi and Jinwoo Kim},
+keywords = {Cyber threat intelligence, Large language models (LLMs), Hallucination, Summarization, Question answering, Named entity recognition (NER)},
+abstract = {Large language models (LLMs) are increasingly used in cyber threat intelligence (CTI) tasks, such as summarization and question answering. However, they may produce hallucinations, false or misleading content not grounded in the source text, which can mislead analysts and corrupt downstream security decisions. This paper presents an exploratory measurement study of hallucinations in LLM-based CTI. We introduce HalluVision, a reproducible framework that generates LLM outputs, extracts domain-specific entities using a fine-tuned named entity recognition model, and evaluates factual consistency using multiple similarity metrics. Using 4940 real-world cybersecurity articles, we measure hallucinations in outputs from two commercial LLMs and one open-weight LLM. Measurements are validated against 100 human-annotated outputs and two established faithfulness detectors. Results show that semantic similarity aligns with human judgments, whereas entity-based metrics exhibit limited agreement. Differences between models are concentrated in question answering, while entity extraction quality limits what entity-level metrics can reveal.}
 }
 ```
 
